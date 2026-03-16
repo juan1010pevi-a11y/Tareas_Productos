@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}| Inscripción{% endblock %}
+
+{% block content %}
+
+<h1>Únete al Club 🍻</h1>
+<p>Regístrate gratis y empieza a disfrutar la experiencia BeerCraft.</p>
+
+{% if exito %}
+<p style="color: green;"><strong>🎉 ¡Registro exitoso! Bienvenido a la familia BeerCraft.</strong></p>
+{% endif %}
+
+{% if error %}
+<p style="color: red;"><strong>⚠️ {{ error }}</strong></p>
+{% endif %}
+
+<form method="post" action="/inscripcion">
+
+  <p>
+    <label for="nombre">Nombre completo *</label><br>
+    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Cervecero" required maxlength="100">
+  </p>
+
+  <p>
+    <label for="email">Correo electrónico *</label><br>
+    <input type="email" id="email" name="email" placeholder="juan@ejemplo.com" required maxlength="150">
+  </p>
+
+  <p>
+    <label for="edad">Edad * (debes tener mínimo 18 años)</label><br>
+    <input type="number" id="edad" name="edad" placeholder="18" min="18" max="120" required>
+  </p>
+
+  <p>
+    <label for="estilo">Estilo de cerveza favorito</label><br>
+    <select id="estilo" name="estilo">
+      <option value="">-- Selecciona un estilo --</option>
+      <option value="Lager">Lager (suave y refrescante)</option>
+      <option value="IPA">IPA (lupulada e intensa)</option>
+      <option value="Stout">Stout (oscura y cremosa)</option>
+      <option value="Wheat">Trigo / Wheat (frutal y ligera)</option>
+      <option value="Pale Ale">Pale Ale (equilibrada)</option>
+      <option value="Sour">Sour (ácida y refrescante)</option>
+      <option value="Otro">Otro / Explorador</option>
+    </select>
+  </p>
+
+  <p>
+    <button type="submit">Registrarme</button>
+    <a href="/">Volver al inicio</a>
+  </p>
+
+</form>
+
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}| Miembros{% endblock %}
+
+{% block content %}
+
+<h1>Miembros del Club 🍻</h1>
+<p>Usuarios registrados en la base de datos.</p>
+
+{% if miembros %}
+  <p>Total de miembros: <strong>{{ miembros|length }}</strong></p>
+
+  <table border="1" cellpadding="8" cellspacing="0">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>Email</th>
+        <th>Edad</th>
+        <th>Estilo favorito</th>
+        <th>Fecha de registro</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for m in miembros %}
+      <tr>
+        <td>{{ m.id }}</td>
+        <td>{{ m.nombre }}</td>
+        <td>{{ m.email }}</td>
+        <td>{{ m.edad }}</td>
+        <td>{{ m.estilo or "No especificado" }}</td>
+        <td>{{ m.fecha.strftime('%d/%m/%Y %H:%M') }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+
+{% else %}
+  <p>Aún no hay miembros registrados. <a href="/inscripcion">¡Sé el primero!</a></p>
+{% endif %}
+
+{% endblock %}

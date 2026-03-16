@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BeerCraft {% block title %}{% endblock %}</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    nav {
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    nav a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #333;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid #ccc;
+      margin-top: 40px;
+      padding-top: 10px;
+      font-size: 0.85rem;
+      color: #666;
+    }
+  </style>
+  {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+<nav>
+  <strong><a href="/">BeerCraft 🍺</a></strong>
+  <a href="/">Inicio</a>
+  <a href="/inscripcion">Únete</a>
+  <a href="/miembros">Miembros</a>
+</nav>
+
+<main>
+  {% block content %}{% endblock %}
+</main>
+
+<footer>
+  <p>© 2025 BeerCraft · Hecho con FastAPI · Solo para mayores de 18 años</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}| Inicio{% endblock %}
+
+{% block content %}
+
+<h1>Bienvenido a BeerCraft 🍺</h1>
+<p>El club de cerveza artesanal para quienes saben que la vida sabe mejor con una buena pinta en mano.</p>
+
+<p>
+  <a href="/inscripcion">Únete al Club</a> |
+  <a href="#catalogo">Ver Cervezas</a>
+</p>
+
+<hr>
+
+<h2>¿Por qué BeerCraft?</h2>
+<ul>
+  <li><strong>Ingredientes Premium:</strong> Seleccionamos los mejores maltes y lúpulos del mundo.</li>
+  <li><strong>Recetas Únicas:</strong> Cada lote es una experimentación creativa de nuestros maestros cerveceros.</li>
+  <li><strong>Envío Mensual:</strong> Recibe una caja curada directo en tu puerta cada mes.</li>
+  <li><strong>Aprende y Disfruta:</strong> Acceso a guías de maridaje, catas y talleres exclusivos.</li>
+</ul>
+
+<hr>
+
+<h2 id="catalogo">Nuestras Cervezas</h2>
+
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Descripción</th>
+      <th>Estilo</th>
+      <th>ABV</th>
+      <th>Precio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Golden Sunset Lager</td>
+      <td>Suave, refrescante, con notas de miel y cereal tostado.</td>
+      <td>Lager</td>
+      <td>4.8%</td>
+      <td>$8.500</td>
+    </tr>
+    <tr>
+      <td>Jungle IPA</td>
+      <td>Explosión de lúpulo tropical. Maracuyá, pino y un amargor elegante.</td>
+      <td>IPA</td>
+      <td>6.5%</td>
+      <td>$10.900</td>
+    </tr>
+    <tr>
+      <td>Red Ember Ale</td>
+      <td>Cerveza roja con notas de caramelo, toffee y un toque ahumado.</td>
+      <td>Ale</td>
+      <td>5.5%</td>
+      <td>$9.800</td>
+    </tr>
+    <tr>
+      <td>Midnight Stout</td>
+      <td>Oscura e intensa. Notas de café, chocolate amargo y vainilla.</td>
+      <td>Stout</td>
+      <td>7.2%</td>
+      <td>$11.500</td>
+    </tr>
+    <tr>
+      <td>Sunny Wheat</td>
+      <td>Trigo belga con coriandro y cáscara de naranja. Ligera y turbia.</td>
+      <td>Wheat</td>
+      <td>4.2%</td>
+      <td>$8.200</td>
+    </tr>
+    <tr>
+      <td>Verde Session IPA</td>
+      <td>Baja graduación, mucho sabor. Lúpulo verde fresco y fácil de tomar.</td>
+      <td>Session</td>
+      <td>3.8%</td>
+      <td>$7.900</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr>
+
+<p><strong>¿Quieres ser parte del club?</strong> <a href="/inscripcion">Inscríbete aquí</a></p>
+
+{% endblock %}
